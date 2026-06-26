@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+}
+.p1{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    height: 10px;
+    color: rgba(128, 128, 128, 0.575);
+}
+.mtavarilogo{
+    margin-top: 80px;
+}
+.teqsti{
+    margin-top: 90px;
+}
+.patarateqsti{
+margin-top: 20px;
+}
+.matsvqyvknopka {
+    background-color: #24bca3;
+    color: #ffffff;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+    box-shadow: 0 5px 15px rgba(36, 188, 163, 0.3);
+    transition: 0.2s;
+}
+.matsvqyvknopka:hover {
+    background-color: #1ba38c;
+}
+.bookmarkknopka {
+    background-color: #606eff;
+    color: #ffffff;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+    box-shadow: 0 5px 15px rgba(96, 110, 255, 0.3);
+    transition: 0.2s;
+}
+.bookmarkknopka:hover {
+    background-color: #4b59e6;
+}
+.butonebi{
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+    gap: 20px;
+}
+body {
+    background-color: #ffffff;
+    color: #4c545d;
+    text-align: center;
+}
+.konteineri {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+.seqcia {
+    margin-bottom: 50px;
+}
+.seqcia h2 {
+    font-size: 28px;
+    color: #24292e;
+    margin-bottom: 15px;
+}
+.gancvxorci {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #9fabb7;
+}
+.kontentizona {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 80px;
+    text-align: left;
+}
+.fotiisbloki {
+    flex: 1;
+}
+.makfoto {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+}
+.listisbloki {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.punkti h3 {
+    font-size: 18px;
+    color: #24292e;
+    margin-bottom: 6px;
+}
+.punkti p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #9fabb7;
+}
+.gadjetebisfoto {
+    margin-top: 40px;
+}
+.moblfoto {
+    width: 100%;
+    max-width: 650px;
+    display: block;
+    margin: 0 auto;
+}
